@@ -1,0 +1,22 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Personal data and exports
+*-backup*.json
+*backup*.json
+receipts/
+invoices/
+private-data/
+user-data/
+*.sqlite
+*.db
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
